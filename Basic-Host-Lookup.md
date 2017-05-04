@@ -25,7 +25,7 @@ with DxlClient(config) as dxl_client:
 ```
 
 Once a connection is established to the DXL fabric, a `MaxMindGeolocationClient` instance is
-created which will be used to invoke remote commands on the MaxMind DXL service..
+created which will be used to invoke remote commands on the MaxMind DXL service.
 
 Next, the `lookup_host()` method is invoked with the host to receive Geolocation information about.
 
