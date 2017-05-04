@@ -10,7 +10,7 @@
 
 **SDK Modules**
   
-  * [Client](https://opendxl.github.io/opendxl-maxmind-client-python/pydoc/maxmindclient.client.html)
+  * [Client](https://opendxl.github.io/opendxl-maxmind-client-python/pydoc/dxlmaxmindclient.client.html)
 
 **Examples**
 
